@@ -39,7 +39,7 @@ Health Check -> OWASP ZAP -> Release Eligibility
 - 100% reduction in detected baseline findings.
 - 62 scanner rules passed in hardened assessment.
 - 3/3 automated local security gate tests passed.
-- Five Jenkins stages configured; execution pending.
+- Jenkins Build #2: SUCCESS (5/5 stages passed).
 
 ## Security Controls
 
@@ -97,3 +97,19 @@ Syed Muhammad Hasnain Abbas Naqvi
 DevOps and DevSecOps Trainee
 
 Day 39/100 - DevOps Academy
+
+
+## Jenkins CI Verification
+
+- Job: webshield-security-ci
+- Build: 2
+- Status: SUCCESS
+- Verified commit: `443d7ca`
+- DAST alerts: 0
+- Scanner rules passed: 62
+- Execution time: approximately 56 seconds
+
+See [CI verification evidence](docs/ci-verification.md).
+
+The dashboard displays historical verified results,
+not a live Jenkins status feed.

@@ -114,8 +114,8 @@ and fail-closed release eligibility checks.</p>
 
 <div class="card">
 <p>JENKINS PIPELINE</p>
-<strong class="warning">PENDING</strong>
-<small>Five stages configured</small>
+<strong class="good">PASS</strong>
+<small>Build #2 | 5/5 stages passed</small>
 </div>
 
 </div>
@@ -178,7 +178,7 @@ release decisions through automated policy enforcement.</p>
 
 <footer>
 WebShield 360 | DevSecOps Academy |
-Historical local assessment, 17 December 2026.
+Historical local and Jenkins CI assessment, 17 December 2026. Verified CI commit: 443d7ca.
 Passive DAST results are not a complete security certification.
 </footer>
 
