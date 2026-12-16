@@ -75,6 +75,9 @@ docker run --rm \
     --memory 1200m \
     --cpus 1.5 \
     --user "$(id -u):$(id -g)" \
+    --workdir /zap/wrk \
+    --env HOME=/tmp \
+    --env JAVA_TOOL_OPTIONS=-Duser.home=/tmp \
     -v "$PWD/reports:/zap/wrk:rw" \
     "$ZAP_IMAGE" \
     zap-baseline.py \
