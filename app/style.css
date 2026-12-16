@@ -1,0 +1,132 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 35px;
+    background: #07111f;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+    max-width: 1500px;
+    margin-inline: auto;
+}
+
+header {
+    border-bottom: 1px solid #24364d;
+    padding-bottom: 25px;
+}
+
+.brand {
+    color: #38bdf8;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 10px 0 20px;
+}
+
+.status {
+    background: #103c32;
+    color: #4ade80;
+    padding: 9px 15px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.hero { padding: 25px 0; }
+
+.eyebrow {
+    color: #38bdf8;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+h1 { font-size: clamp(30px,5vw,48px); }
+
+h2 { color: #e2e8f0; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 15px;
+}
+
+.card, .panel {
+    background: #101e30;
+    border: 1px solid #24364d;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.card strong {
+    display: block;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.card small { color: #94a3b8; }
+
+.good { color: #4ade80; }
+.warning { color: #fbbf24; }
+
+.panel {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.track {
+    display: flex;
+    background: #24364d;
+    height: 18px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.medium { width: 40%; background: #f59e0b; }
+.low { width: 60%; background: #eab308; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #24364d;
+}
+
+th { color: #94a3b8; }
+
+.flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.flow span {
+    border: 1px solid #38bdf8;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+footer {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 30px;
+    line-height: 1.7;
+}
+
+@media(max-width:600px) {
+    body { padding: 15px; }
+    td, th { padding: 10px; }
+}
